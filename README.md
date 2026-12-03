@@ -1,68 +1,89 @@
 # Health Indicators Classification Project
 
+## Project Overview
+
+This project applies Machine Learning classification techniques to two healthcare datasets to analyze and predict health-related conditions.
+
+The project covers the main stages of a Machine Learning workflow, including data cleaning, preprocessing, exploratory data analysis, model training, and performance evaluation.
+
 ## Team Members
 
-1. **Mohamed Abdelhamid Mohamed** — Student ID: `2024036796`
-2. **Yehia Mamdouh Mahmoud** — Student ID: `2024301376`
+1. **Mohamed Abdelhamid Mohamed**
+2. **Yehia Mamdouh Mahmoud**
 
-## Project Description
+## Datasets
 
-This project applies Machine Learning classification algorithms to two health-related datasets:
+The project uses the following datasets:
 
-- Diabetes Health Indicators Dataset (`diabetes_binary_health.csv`)
-- Heart Disease Dataset (`heart_disease_uci.csv`)
+- **Diabetes Health Indicators Dataset:** `diabetes_binary_health_indicators_BRFSS2015.csv`
+- **Heart Disease Dataset:** `heart_disease_uci.csv`
 
-The project includes data cleaning, preprocessing, model training, hyperparameter tuning, and performance evaluation.
+## Machine Learning Algorithms
 
-The following Machine Learning algorithms are used:
+The project uses the following classification algorithms:
 
 - Logistic Regression
 - Random Forest
 - Linear Support Vector Machine (Linear SVM)
 
+## Project Workflow
+
+1. Load the original datasets.
+2. Explore the datasets and understand their features.
+3. Clean and preprocess the data.
+4. Prepare the cleaned datasets for Machine Learning.
+5. Train classification models.
+6. Evaluate model performance using appropriate metrics.
+7. Compare the performance of the models.
+
+## Technologies Used
+
+- Python 3
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
 ## Project Files
 
-Make sure the following files are in the same project folder:
-
-- `health_project_beginner_no_functions.py`
-- `diabetes_binary_health_indicators_BRFSS2015.csv`
-- `heart_disease_uci.csv`
+| File | Description |
+|---|---|
+| `diabetes_binary_health.py` | Diabetes dataset processing and classification |
+| `heart_disease.py` | Heart disease dataset processing and classification |
+| `diabetes_binary_health_indicators_BRFSS2015.csv` | Original diabetes dataset |
+| `heart_disease_uci.csv` | Original heart disease dataset |
+| `heart_disease_cleaned.csv` | Cleaned heart disease dataset |
+| `heart_outputs/` | Heart disease analysis outputs |
 
 ## Requirements
 
-Install Python 3 and the required libraries.
-
-Run this command in the terminal:
+Install Python 3, then install the required libraries:
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
 ```
 
-## How to Run the Code
+## How to Run
 
-1. Download or clone the project folder.
-2. Place both CSV dataset files in the same folder as the Python script.
-3. Open the project folder in VS Code, PyCharm, or a terminal.
-4. Install the required libraries using the command above.
-5. Run the Python script:
+1. Clone or download this repository.
+2. Open the project folder in VS Code, PyCharm, or another Python IDE.
+3. Install the required libraries.
+4. Run the Python scripts:
 
 ```bash
-python health_project_beginner_no_functions.py
+python diabetes_binary_health.py
 ```
 
-6. The script will clean and preprocess the datasets, train the machine learning models, and evaluate their performance.
+```bash
+python heart_disease.py
+```
 
-## Output
-
-The generated results are saved in the `project_outputs` folder, including:
-
-- Cleaned datasets.
-- Model evaluation metrics.
-- Confusion matrices.
-- Model comparison results and charts.
+5. The scripts will process the datasets, train the classification models, and generate evaluation results.
 
 ## Notes
 
-- Make sure the CSV filenames match the names specified in the Python script.
-- Run the script from the project folder.
-- The cleaned datasets are generated before model training and are then used by the models.
+- Keep the original CSV files in the project folder.
+- Make sure the dataset filenames match those used in the Python scripts.
+- The cleaned datasets are prepared before being used in model training.
+- Results and generated files may be saved in output folders created by the scripts.
